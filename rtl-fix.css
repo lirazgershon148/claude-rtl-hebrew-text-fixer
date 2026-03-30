@@ -1,0 +1,18 @@
+/* Claude RTL — Minimal CSS safety net */
+
+/* Don't touch code blocks, inputs, or editable areas */
+[dir="rtl"] code,
+[dir="rtl"] pre,
+[dir="rtl"] .code-block,
+[dir="rtl"] textarea,
+[dir="rtl"] input {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: normal !important;
+}
+
+/* Small RTL indicator */
+body::after {
+  content: '';
+  display: none;
+}

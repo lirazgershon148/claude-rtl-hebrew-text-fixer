@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Claude RTL — Hebrew Text Fixer",
+  "description": "Auto-detects Hebrew text in Claude chat and applies RTL alignment",
+  "version": "1.1.0",
+  "action": {
+    "default_title": "Claude RTL — Hebrew Text Fixer",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://claude.ai/*",
+        "https://*.claude.ai/*"
+      ],
+      "js": ["content.js"],
+      "css": ["rtl-fix.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
