@@ -20,4 +20,4 @@ The extension runs locally in your browser. It reads the text content of Claude.
 This extension only requires access to `claude.ai` to function. No other permissions are requested.
 
 ## Contact
-For questions about this privacy policy, please open an issue on the GitHub repository.
+For questions about this privacy policy, please open an issue on the [GitHub repository](https://github.com/lirazgershon148/claude-rtl-hebrew-text-fixer/issues).
